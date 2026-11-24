@@ -4,7 +4,6 @@
 
 **Suite ligera y nativa para Windows diseñada para gestionar, personalizar y reparar los iconos y accesos directos del sistema.**
 
-[![Descargar LittleShortcut v1.6.5](https://img.shields.io/badge/Descargar_LittleShortcut-v1.6.5_(MediaFire)-0070F3?style=for-the-badge&logo=windows)](https://www.mediafire.com/file/3wum4lf9xjrulgd/LittleShortcut_v1.6.5.zip/file)
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
