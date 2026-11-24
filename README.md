@@ -49,7 +49,6 @@ El archivo **`LittleShortcut_v1.6.5.zip`** incluye tanto el ejecutable listo par
 
 ## 🚀 Instalación y uso
 
-1. Haz clic en el botón **[Descargar LittleShortcut v1.6.5 (MediaFire)](https://www.mediafire.com/file/3wum4lf9xjrulgd/LittleShortcut_v1.6.5.zip/file)** en la parte superior.
 2. Descomprime el archivo `.zip` en una carpeta de tu equipo.
 3. Ejecuta **`GestorAccesosDirectos.exe`**.
 
