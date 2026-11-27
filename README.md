@@ -10,6 +10,8 @@
 ![Open Source](https://img.shields.io/badge/Open%20Source-MIT-green?style=flat-square)
 ![Version](https://img.shields.io/badge/Versi%C3%B3n-1.6.5-red?style=flat-square)
 
+[![Web Oficial - Little Suite](https://img.shields.io/badge/WEB_OFICIAL-LITTLE_SUITE-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://square-union-8bc2.littleldemon420.workers.dev/)
+
 </div>
 
 ---
